@@ -1,4 +1,3 @@
-
 # Wind Inspection Data Pipeline
 
 A Python-based data processing project developed as part of a technical challenge for a renewable energy engineering internship. The project focuses on transforming wind turbine inspection records into structured datasets, validating data integrity, identifying missing information and priority findings, and preparing outputs for further analysis.
@@ -260,3 +259,11 @@ Manual review is treated as a separate step from automated transformation, allow
 The original inspection dataset, processed inspection records, and generated deliverables are not included in this public repository.
 
 The repository contains the project source code and documentation only. Data files and generated outputs are excluded through `.gitignore` to avoid publishing potentially confidential information.
+
+## Future Development: Relational Database Integration
+
+The current data processing structure provides a foundation for future integration with a relational database. By separating general inspection information from checklist records and preserving source traceability, the pipeline produces structured datasets that can be mapped to relational tables.
+
+A potential next step is to implement a database layer using SQLite, introducing primary and foreign keys, relationships between turbines and inspections, and a structured representation of checklist items and their recorded results. This would extend the project beyond file-based processing, enabling more flexible SQL queries, historical comparisons across inspections, and further analytical applications.
+
+The existing CSV transformation workflow would remain as an intermediate data preparation layer, while database integration would provide an additional layer for structured storage and querying.
